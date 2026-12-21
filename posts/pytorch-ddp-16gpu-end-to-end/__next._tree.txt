@@ -5,4 +5,4 @@
 :HL["/pblog/images/pytorch-ddp-16gpu-end-to-end/nccl-ring.svg","image"]
 :HL["/pblog/images/pytorch-ddp-16gpu-end-to-end/topology-selection.svg","image"]
 :HL["/pblog/images/pytorch-ddp-16gpu-end-to-end/ddp-iteration.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"pytorch-ddp-16gpu-end-to-end","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"q4CSR3lCrW2m5S6_grHR0"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"pytorch-ddp-16gpu-end-to-end","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"yKLdqmmOou0p0CWvwIrY9"}

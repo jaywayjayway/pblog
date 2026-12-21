@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940" role="img" aria-labelledby="title desc">
+<title id="title">多副本并行与单请求内模型并行的区别</title>
+<desc id="desc">三个完整独立实例在同一时间处理不同请求集合，每个实例内是一组协同的 TP Rank；实例之间不交换每个 Token 的计算结果。</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#15112d"/></linearGradient>
+<linearGradient id="cyan" x2="1" y2="1"><stop stop-color="#123a55"/><stop offset="1" stop-color="#0d5260"/></linearGradient>
+<linearGradient id="purple" x2="1" y2="1"><stop stop-color="#33235f"/><stop offset="1" stop-color="#50306d"/></linearGradient>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;fill:#eaf6ff}.title{font-size:36px;font-weight:700}.label{font-size:25px;font-weight:650}.small{font-size:21px;fill:#c4d5e5}.sub{font-size:22px;fill:#9fb7ca}.mini{font-size:18px;fill:#b6c9dc}</style>
+</defs>
+<rect width="1600" height="940" rx="28" fill="url(#bg)"/>
+<text x="70" y="76" class="title">“同时工作”：多个请求并行，不是同一 Prompt 被广播</text><text x="70" y="120" class="sub">时间与请求集合为概念示意 · 不代表 Z300 实测吞吐或推荐 GPU 数量</text>
+<rect x="70" y="171" width="1440" height="559" rx="22" fill="#0b1c31" stroke="#29435d" stroke-width="2"/>
+<text x="720" y="220" class="label" text-anchor="middle">同一时间段中的三个独立模型实例</text>
+<g><rect x="112" y="257" width="426" height="418" rx="18" fill="url(#cyan)" stroke="#48d7e8" stroke-width="2"/><text x="325" y="305" class="label" text-anchor="middle">实例 A</text><text x="325" y="346" class="small" text-anchor="middle">请求 1、4、7 → 同一连续批次</text><rect x="147" y="385" width="356" height="82" rx="12" fill="#152c4a"/><text x="325" y="417" class="small" text-anchor="middle">Rank 0 ↔ Rank 1 ↔ …</text><text x="325" y="449" class="mini" text-anchor="middle">实例内 TP 协同计算</text><text x="325" y="521" class="small" text-anchor="middle">本地队列 / KV / Decode</text><text x="325" y="578" class="mini" text-anchor="middle">一个完整模型服务端点</text><text x="325" y="624" class="mini" text-anchor="middle">实例内请求可以分批交替</text></g>
+<g><rect x="587" y="257" width="426" height="418" rx="18" fill="url(#purple)" stroke="#a882ff" stroke-width="2"/><text x="800" y="305" class="label" text-anchor="middle">实例 B</text><text x="800" y="346" class="small" text-anchor="middle">请求 2、5、8 → 同一连续批次</text><rect x="622" y="385" width="356" height="82" rx="12" fill="#352554"/><text x="800" y="417" class="small" text-anchor="middle">Rank 0 ↔ Rank 1 ↔ …</text><text x="800" y="449" class="mini" text-anchor="middle">实例内 TP 协同计算</text><text x="800" y="521" class="small" text-anchor="middle">本地队列 / KV / Decode</text><text x="800" y="578" class="mini" text-anchor="middle">一个完整模型服务端点</text><text x="800" y="624" class="mini" text-anchor="middle">独立输出自己的请求</text></g>
+<g><rect x="1062" y="257" width="426" height="418" rx="18" fill="url(#cyan)" stroke="#48d7e8" stroke-width="2"/><text x="1275" y="305" class="label" text-anchor="middle">实例 C</text><text x="1275" y="346" class="small" text-anchor="middle">请求 3、6、9 → 同一连续批次</text><rect x="1097" y="385" width="356" height="82" rx="12" fill="#152c4a"/><text x="1275" y="417" class="small" text-anchor="middle">Rank 0 ↔ Rank 1 ↔ …</text><text x="1275" y="449" class="mini" text-anchor="middle">实例内 TP 协同计算</text><text x="1275" y="521" class="small" text-anchor="middle">本地队列 / KV / Decode</text><text x="1275" y="578" class="mini" text-anchor="middle">一个完整模型服务端点</text><text x="1275" y="624" class="mini" text-anchor="middle">必要时接收新的请求</text></g>
+<path d="M538 465 H587 M1013 465 H1062" stroke="#91a6bc" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="562" y="450" class="mini" text-anchor="middle">无同步</text><text x="1037" y="450" class="mini" text-anchor="middle">无同步</text>
+<rect x="180" y="766" width="1240" height="91" rx="18" fill="url(#cyan)" stroke="#48d7e8" stroke-width="2"/><text x="800" y="804" class="label" text-anchor="middle">跨实例：请求级并行 / 吞吐扩展</text><text x="800" y="837" class="small" text-anchor="middle">单实例：Token / 模型并行 + 连续批处理 / 单请求与局部吞吐</text>
+<text x="70" y="900" class="sub">副本数增加不等于单请求更快；多实例仍需按负载和队列分配，才会同时有工作</text>
+</svg>

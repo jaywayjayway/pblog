@@ -3,4 +3,4 @@
 :HL["/pblog/images/nccl-allreduce-gpu-nic-topology/gpu-nic-paths.svg","image"]
 :HL["/pblog/images/nccl-allreduce-gpu-nic-topology/hgx-multirail.svg","image"]
 :HL["/pblog/images/nccl-allreduce-gpu-nic-topology/nccl-e2e-path.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"nccl-allreduce-gpu-nic-topology","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"q4CSR3lCrW2m5S6_grHR0"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"nccl-allreduce-gpu-nic-topology","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"yKLdqmmOou0p0CWvwIrY9"}

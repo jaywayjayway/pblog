@@ -4,4 +4,4 @@
 :HL["/pblog/images/kv-cache-aware-routing-principles/warm-vs-busy.svg","image"]
 :HL["/pblog/images/kv-cache-aware-routing-principles/cache-state-lifecycle.svg","image"]
 :HL["/pblog/images/kv-cache-aware-routing-principles/pd-routing-candidates.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"kv-cache-aware-routing-principles","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"q4CSR3lCrW2m5S6_grHR0"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"kv-cache-aware-routing-principles","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"yKLdqmmOou0p0CWvwIrY9"}

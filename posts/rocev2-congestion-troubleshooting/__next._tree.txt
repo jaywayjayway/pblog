@@ -5,4 +5,4 @@
 :HL["/pblog/images/rocev2-congestion-troubleshooting/buffer-thresholds.svg","image"]
 :HL["/pblog/images/rocev2-congestion-troubleshooting/pfc-spread-multirail.svg","image"]
 :HL["/pblog/images/rocev2-congestion-troubleshooting/troubleshooting-decision-tree.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"rocev2-congestion-troubleshooting","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"q4CSR3lCrW2m5S6_grHR0"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"rocev2-congestion-troubleshooting","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"yKLdqmmOou0p0CWvwIrY9"}

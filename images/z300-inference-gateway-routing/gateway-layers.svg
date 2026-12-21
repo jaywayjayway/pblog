@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">推理入口的三个职责层次</title>
+<desc id="desc">客户端通过接入层完成鉴权与业务分池，由推理路由器选择一个模型服务端点，最终由引擎排队、批处理和执行；示意架构，不代表某种 Z300 节点布局。</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#15112d"/></linearGradient>
+<linearGradient id="cyan" x2="1" y2="1"><stop stop-color="#123a55"/><stop offset="1" stop-color="#0d5260"/></linearGradient>
+<linearGradient id="purple" x2="1" y2="1"><stop stop-color="#33235f"/><stop offset="1" stop-color="#50306d"/></linearGradient>
+<marker id="cyanArrow" markerWidth="10" markerHeight="10" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8Z" fill="#48d7e8"/></marker>
+<marker id="purpleArrow" markerWidth="10" markerHeight="10" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8Z" fill="#a882ff"/></marker>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;fill:#eaf6ff}.title{font-size:36px;font-weight:700}.label{font-size:25px;font-weight:650}.small{font-size:21px;fill:#c4d5e5}.sub{font-size:22px;fill:#9fb7ca}.mini{font-size:18px;fill:#b6c9dc}</style>
+</defs>
+<rect width="1600" height="900" rx="28" fill="url(#bg)"/>
+<text x="70" y="76" class="title">推理入口：接入、选择与执行不是同一件事</text><text x="70" y="120" class="sub">概念架构 · 组件可以合并进程或独立部署，职责与数据链仍需分别验证</text>
+<rect x="70" y="177" width="250" height="125" rx="18" fill="#0b1c31" stroke="#29435d" stroke-width="2"/>
+<text x="195" y="226" class="label" text-anchor="middle">客户端</text><text x="195" y="269" class="small" text-anchor="middle">OpenAI 兼容请求</text>
+<path d="M320 239 H375" fill="none" stroke="#48d7e8" stroke-width="4" marker-end="url(#cyanArrow)"/>
+<rect x="385" y="165" width="370" height="155" rx="20" fill="url(#cyan)" stroke="#48d7e8" stroke-width="2"/>
+<text x="570" y="212" class="label" text-anchor="middle">① 接入层 / 代理数据面</text><text x="570" y="253" class="small" text-anchor="middle">鉴权 · 配额 · 限流 · 业务分池</text><text x="570" y="286" class="mini" text-anchor="middle">流式响应 / 取消传播 / 协议适配</text>
+<path d="M755 239 H815" fill="none" stroke="#a882ff" stroke-width="4" marker-end="url(#purpleArrow)"/>
+<rect x="825" y="165" width="690" height="155" rx="20" fill="url(#purple)" stroke="#a882ff" stroke-width="2"/>
+<text x="1170" y="210" class="label" text-anchor="middle">② 推理路由：本次请求交给哪个 Endpoint</text><text x="1170" y="253" class="small" text-anchor="middle">健康 / 兼容性 / 队列 / 在途 Token / 前缀缓存</text><text x="1170" y="287" class="mini" text-anchor="middle">状态可延迟：预测命中不等于引擎真实复用</text>
+<path d="M1170 320 V386" fill="none" stroke="#a882ff" stroke-width="4" marker-end="url(#purpleArrow)"/>
+<text x="1188" y="363" class="mini">选定一个完整模型实例，而非一张 TP Rank</text>
+<rect x="70" y="405" width="1435" height="345" rx="22" fill="#0b1c31" stroke="#29435d" stroke-width="2"/>
+<text x="105" y="450" class="label">③ 模型实例：独立执行完整 Prefill + Decode</text>
+<g><rect x="110" y="490" width="400" height="205" rx="17" fill="url(#cyan)" stroke="#48d7e8" stroke-width="2"/><text x="310" y="534" class="label" text-anchor="middle">实例 A · Endpoint A</text><text x="310" y="575" class="small" text-anchor="middle">实例内并行：TP / EP 等</text><text x="310" y="614" class="small" text-anchor="middle">排队 → 批处理 → 执行</text><text x="310" y="655" class="mini" text-anchor="middle">一组 GPU，不等于一个 GPU</text></g>
+<g><rect x="590" y="490" width="400" height="205" rx="17" fill="url(#cyan)" stroke="#48d7e8" stroke-width="2"/><text x="790" y="534" class="label" text-anchor="middle">实例 B · Endpoint B</text><text x="790" y="575" class="small" text-anchor="middle">独立 KV / 队列 / 引擎状态</text><text x="790" y="614" class="small" text-anchor="middle">同时服务其他请求</text><text x="790" y="655" class="mini" text-anchor="middle">无需逐 Token 跨副本同步</text></g>
+<g><rect x="1070" y="490" width="400" height="205" rx="17" fill="url(#cyan)" stroke="#48d7e8" stroke-width="2"/><text x="1270" y="534" class="label" text-anchor="middle">实例 C · Endpoint C</text><text x="1270" y="575" class="small" text-anchor="middle">独立 KV / 队列 / 引擎状态</text><text x="1270" y="614" class="small" text-anchor="middle">同时服务其他请求</text><text x="1270" y="655" class="mini" text-anchor="middle">端点与节点不必然一一对应</text></g>
+<rect x="240" y="784" width="1120" height="67" rx="15" fill="#132a40" stroke="#48d7e8" stroke-width="2"/>
+<text x="800" y="826" class="label" text-anchor="middle">选路之后必须直达所选端点，不能再次被随机分流</text>
+</svg>
