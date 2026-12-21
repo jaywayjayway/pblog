@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /pblog/
+
+Sitemap: https://jaywayjayway.github.io/pblog/sitemap.xml

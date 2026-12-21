@@ -1,0 +1,6 @@
+:HL["/pblog/_next/static/css/0fda40ec9775fe5c.css","style"]
+:HL["/pblog/images/rdma-infiniband-rocev2/rdma-data-path.svg","image"]
+:HL["/pblog/images/rdma-infiniband-rocev2/ib-rocev2-stack.svg","image"]
+:HL["/pblog/images/rdma-infiniband-rocev2/rdma-congestion-control.svg","image"]
+:HL["/pblog/images/rdma-infiniband-rocev2/rocev2-connection-flow.svg","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"rdma-infiniband-rocev2","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"WycntLbVoNOakZHA9Dzue"}

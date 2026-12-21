@@ -1,0 +1,8 @@
+:HL["/pblog/_next/static/css/0fda40ec9775fe5c.css","style"]
+:HL["/pblog/images/topology-aware-scheduling-dcgm/placement-candidates.svg","image"]
+:HL["/pblog/images/topology-aware-scheduling-dcgm/scheduling-responsibilities.svg","image"]
+:HL["/pblog/images/topology-aware-scheduling-dcgm/numa-device-affinity.svg","image"]
+:HL["/pblog/images/topology-aware-scheduling-dcgm/gang-fragmentation.svg","image"]
+:HL["/pblog/images/topology-aware-scheduling-dcgm/completion-time-tradeoff.svg","image"]
+:HL["/pblog/images/topology-aware-scheduling-dcgm/dcgm-cross-layer-observability.svg","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"topology-aware-scheduling-dcgm","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"WycntLbVoNOakZHA9Dzue"}
