@@ -1,7 +1,7 @@
-:HL["/pblog/_next/static/css/0fda40ec9775fe5c.css","style"]
+:HL["/pblog/_next/static/css/d811a2debda99f9b.css","style"]
 :HL["/pblog/images/nccl-multirail-roce-ecmp/communication-layers.svg","image"]
 :HL["/pblog/images/nccl-multirail-roce-ecmp/gpu-nic-selection.svg","image"]
 :HL["/pblog/images/nccl-multirail-roce-ecmp/qp-ecmp.svg","image"]
 :HL["/pblog/images/nccl-multirail-roce-ecmp/hca-experiment.svg","image"]
 :HL["/pblog/images/nccl-multirail-roce-ecmp/observability.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"nccl-multirail-roce-ecmp","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"WycntLbVoNOakZHA9Dzue"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"nccl-multirail-roce-ecmp","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"q4CSR3lCrW2m5S6_grHR0"}
