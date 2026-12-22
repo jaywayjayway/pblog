@@ -1,7 +1,7 @@
-:HL["/pblog/_next/static/css/d811a2debda99f9b.css","style"]
+:HL["/pblog/_next/static/css/9a82bf843fec0ed3.css","style"]
 :HL["/pblog/images/kv-cache-aware-routing-principles/routing-three-layers.svg","image"]
 :HL["/pblog/images/kv-cache-aware-routing-principles/prefix-block-matching.svg","image"]
 :HL["/pblog/images/kv-cache-aware-routing-principles/warm-vs-busy.svg","image"]
 :HL["/pblog/images/kv-cache-aware-routing-principles/cache-state-lifecycle.svg","image"]
 :HL["/pblog/images/kv-cache-aware-routing-principles/pd-routing-candidates.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"kv-cache-aware-routing-principles","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"yKLdqmmOou0p0CWvwIrY9"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"kv-cache-aware-routing-principles","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"97yF7_xRtsexx8f18dAQj"}

@@ -1,6 +1,6 @@
-:HL["/pblog/_next/static/css/d811a2debda99f9b.css","style"]
+:HL["/pblog/_next/static/css/9a82bf843fec0ed3.css","style"]
 :HL["/pblog/images/rocev2-1024-gpu-network-design/cluster-fabric-overview.svg","image"]
 :HL["/pblog/images/rocev2-1024-gpu-network-design/leaf-port-model.svg","image"]
 :HL["/pblog/images/rocev2-1024-gpu-network-design/plane-designs.svg","image"]
 :HL["/pblog/images/rocev2-1024-gpu-network-design/ip-asn-plan.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"rocev2-1024-gpu-network-design","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"yKLdqmmOou0p0CWvwIrY9"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"rocev2-1024-gpu-network-design","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"97yF7_xRtsexx8f18dAQj"}

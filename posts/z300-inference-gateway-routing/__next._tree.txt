@@ -1,6 +1,6 @@
-:HL["/pblog/_next/static/css/d811a2debda99f9b.css","style"]
+:HL["/pblog/_next/static/css/9a82bf843fec0ed3.css","style"]
 :HL["/pblog/images/z300-inference-gateway-routing/gateway-layers.svg","image"]
 :HL["/pblog/images/z300-inference-gateway-routing/request-journey.svg","image"]
 :HL["/pblog/images/z300-inference-gateway-routing/replica-parallelism.svg","image"]
 :HL["/pblog/images/z300-inference-gateway-routing/cache-load-tradeoff.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"z300-inference-gateway-routing","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"yKLdqmmOou0p0CWvwIrY9"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"posts","param":null,"prefetchHints":4192,"slots":{"children":{"name":"slug","param":{"type":"d","key":"z300-inference-gateway-routing","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"97yF7_xRtsexx8f18dAQj"}
